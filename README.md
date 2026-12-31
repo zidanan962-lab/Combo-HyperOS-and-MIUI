@@ -1,0 +1,1 @@
+Khusus HyperOS dan MIUI
